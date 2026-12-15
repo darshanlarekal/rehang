@@ -1,0 +1,96 @@
+{
+  "id": "chatcmpl-mxk4jx6m_ap0cy2",
+  "model": "subq-savant-1.4",
+  "created": 1797062395,
+  "usage": {
+    "prompt_tokens": 2770842,
+    "completion_tokens": 14997,
+    "total_tokens": 2785839,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 14033
+    }
+  },
+  "seconds": 304.39,
+  "request_sha256": "ae90d3288166f1756fca64bcc2d336029cc67baaf792f843a2f53a69a1c9ced2",
+  "request_bytes": 12009223,
+  "matches": {
+    "L01": {
+      "quote": "Fire consumed London’s famous Houses of Parliament on the night of October 16, 1834",
+      "record": 5180,
+      "why": "Turner’s oil of the burning Parliament buildings along the Thames fits the river, low-tide, and firefighting details."
+    },
+    "L02": {
+      "quote": "Bierstadt heard that the volcano was active once again",
+      "record": 9854,
+      "why": "The American painter’s Vesuvius canvas matches the uncertain eyewitness account of an eruption."
+    },
+    "L03": {
+      "quote": "this spectacular view of a blazing sunset over wilderness",
+      "record": 9996,
+      "why": "Church’s 1860 sunset landscape was made on the eve of the Civil War and has been read as symbolic conflagration."
+    },
+    "L04": {
+      "quote": "combining multiple views of a single figure",
+      "record": 14238,
+      "why": "Degas’s oil Frieze of Dancers shows a figure repeated from several viewpoints."
+    },
+    "L05": {
+      "quote": "pastel with charcoal on tracing paper mounted on paper",
+      "record": 4978,
+      "why": "This late Degas pastel has the powdery, layered surface described in the fragment."
+    },
+    "L06": {
+      "quote": "only one he created entirely using crayon électrique",
+      "record": 9479,
+      "why": "The drypoint Two Dancers in the Wings matches the two anxious ballerinas beside a dark curtain."
+    },
+    "L07": {
+      "quote": "Cezanne repeatedly painted Mount Sainte-Victoire near his home in Aix-en-Provence",
+      "record": 3350,
+      "why": "The pine branch crossing the sky and echoing the mountain identifies this Cezanne landscape."
+    },
+    "L08": {
+      "quote": "Vincent van Gogh painted this autumnal landscape",
+      "record": 9300,
+      "why": "The twisting trees and charged brushwork fit Van Gogh’s Saint-Rémy landscape."
+    },
+    "L09": {
+      "quote": "they were at work under some enormous plane trees",
+      "record": 13353,
+      "why": "This is Van Gogh’s Road Menders, with giant trunks, heaps of stone, and small village figures."
+    },
+    "L10": {
+      "quote": "Painted with almost scientific accuracy, this still life",
+      "record": 7018,
+      "why": "Monet’s early flower still life fits the peonies, hydrangeas, lilacs, and geraniums; Renoir’s record names Monet as a former studio companion."
+    },
+    "L11": {
+      "quote": "particularly fond of roses, whose full, rounded shapes he likened to the female body",
+      "record": 4479,
+      "why": "Renoir’s Roses in a Vase matches the seven-rose still life and its red-to-white palette."
+    },
+    "L12": {
+      "quote": "One of the first artists to specialize in flower painting",
+      "record": 5660,
+      "why": "Bosschaert’s early Dutch floral still life is painted on copper, and its 1600s blooms were costly rarities."
+    },
+    "L13": {
+      "quote": "only part of a bridge piling is visible",
+      "record": 13695,
+      "why": "Hiroshige’s Tsukudajima from Eitai Bridge foregrounds the passing boat while barely showing the bridge."
+    },
+    "L14": {
+      "quote": "The arched stone bridge over the Meguro River",
+      "record": 14182,
+      "why": "This is the best bridge-print match for the snow-crossing scene, though the record emphasizes the Drum Bridge and Sunset Hill rather than snow, so I flag the match as uncertain."
+    },
+    "L15": {
+      "quote": "Published two years after the great earthquake and fire of 1855",
+      "record": 1752,
+      "why": "Hiroshige’s Sudden Shower over Shin-Ōhashi shows people crossing in rain, and the record notes the bridge’s post-disaster rebuilding."
+    }
+  }
+}

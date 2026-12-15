@@ -1,0 +1,156 @@
+/* Results replay: the museum original stays hung while the available text changes. */
+#results:has(.trace) { max-width:1220px; padding-top:0; overflow-wrap:anywhere }
+.trace-nav,.trace-choices,.trace-range,#trace-metrics,#map-key,.picked-record,.pick-result,.trace-query,.more-traces a,.record-controls,.record-shortcuts { display:flex; align-items:center; gap:16px }
+.trace-nav { border-bottom:1px solid var(--line); padding:16px 0; justify-content:space-between }
+.trace-nav a svg { transform:rotate(180deg) }
+.trace-nav select { min-width:0; width:min(54%,540px); text-overflow:ellipsis; margin:0; padding-inline:14px }
+.trace-nav .quiet { flex:none }
+.trace .quiet,.trace a,.record-controls button,.record-shortcuts button,#record-entry a { color:var(--gold) }
+.trace .quiet:enabled:hover,.trace a:hover,.record-controls button:enabled:hover,.record-shortcuts button:enabled:hover { color:var(--text) }
+.trace-spread { display:grid; grid-template-columns:minmax(0,39%) minmax(0,1fr); grid-template-rows:auto auto 1fr; grid-template-areas:'art title' 'art slip' 'art map'; gap:23px clamp(38px,5vw,80px); margin:34px 0 44px }
+.trace-spread h1 { grid-area:title; font-size:2.1rem }
+.trace-art { grid-area:art; margin:0; padding:10px 0 0; text-align:center; align-self:center; --edge:11px }
+.trace-frame { position:relative; display:inline-flex; align-items:center; justify-content:center; padding:var(--edge); max-width:100%; cursor:zoom-in; outline-offset:6px }
+.trace-frame .frame { display:flex; box-shadow:0 14px 28px 5px #0416177d }
+.trace-frame .frame::before { border:2px solid #dbb875; box-shadow:none }
+.trace-frame .frame::after { inset:-3px; border:1px solid #af935b; box-shadow:none }
+.trace-frame img { width:auto; max-height:clamp(340px,53svh,620px); object-fit:contain }
+.trace-frame>svg { position:absolute; right:calc(9px + var(--edge)); bottom:calc(9px + var(--edge)); background:#102728e6; color:var(--paper); border-radius:50%; padding:8px; width:36px; height:36px }
+.trace-frame:hover>svg { background:var(--gold); color:var(--ink) }
+.trace-art figcaption { margin:20px auto 0; max-width:45ch }
+.trace-art figcaption a { color:var(--text); font:450 1.07rem/1.35 var(--serif); text-decoration:none }
+.trace-art figcaption a:hover { text-decoration:underline; color:var(--gold) }
+.trace-art figcaption a svg { width:16px; color:var(--gold) }
+.trace-art figcaption p { margin:8px 0 0 }
+.trace-art figcaption button { margin:4px auto 0 }
+.trace-spread .slip { grid-area:slip; min-height:108px; animation:none }
+.trace-spread .stub { min-width:82px }
+.trace-spread blockquote { padding:18px 24px; font-size:1.04rem; line-height:1.55 }
+.map-panel { grid-area:map; min-width:0 }
+.map-panel .options { width:100%; margin-bottom:18px }
+.map-panel .options button { flex:1; padding:10px 6px }
+#trace-metrics,#map-key { justify-content:space-between; flex-wrap:wrap; gap:0 12px }
+#trace-rule { color:var(--dim); margin:2px 0 10px; line-height:1.32 }
+#trace-metrics span { font-weight:600; font-size:.92rem }
+#trace-metrics svg,.pick-result svg { width:1.08rem; height:1.08rem; stroke-width:2.2 }
+#trace-map { --unseen:#3a5c58; width:100%; display:block; background:var(--dark); cursor:crosshair; outline-offset:4px }
+#map-key { color:var(--dim); font-size:.86rem; margin:2px 0 6px }
+#map-key .quiet { font-size:.86rem; gap:4px }
+.picked-record { width:100%; gap:19px; text-align:left; padding:17px 0 10px; border-top:1px solid var(--line) }
+.picked-record:hover { background:#fff9e909 }
+.picked-record img { width:78px; height:92px; object-fit:contain; flex:none }
+.picked-record>span { flex:1; min-width:0 }
+.picked-record>svg { color:var(--gold) }
+.pick-result { color:var(--dim); font-size:.87rem; flex-wrap:wrap; gap:4px 14px }
+.pick-result span { font-weight:650 }
+.picked-record strong { display:block; font:450 1.14rem/1.34 var(--serif); margin:4px 0 6px }
+.pick-quote { color:var(--dim); font-size:.93rem; display:block; line-height:1.4 }
+.pick-quote span { white-space:nowrap; margin-left:6px; font-size:.85rem }
+.pick-why { display:block; font-size:.93rem; line-height:1.36; margin-top:7px }
+.pick-why b { font-weight:650 }
+.trace-choices,.trace-range { flex-wrap:wrap; gap:10px 17px; font-size:.93rem }
+.trace-choices select { padding-inline:10px }
+.trace-range { margin:9px 0 12px; gap:0 12px }
+.trace-range label { font-weight:600; min-width:4rem }
+.trace-range input { flex:1; min-width:94px; margin:0; accent-color:var(--gold); height:42px; cursor:pointer }
+#trace-jump:disabled { opacity:1; color:var(--dim) }
+.test-finding { border-top:1px solid var(--line); padding-top:15px; margin-bottom:6px }
+.trace-foot { display:grid; grid-template-columns:1.6fr 1fr; gap:clamp(40px,7vw,104px); border-top:1px solid var(--line); padding:32px 0 25px; align-items:start }
+.trace-foot h2 { margin-bottom:16px; font-size:1.4rem }
+.trace-analysis p { max-width:72ch; margin:8px 0; color:var(--dim) }
+.trace-analysis b { color:var(--text) }
+.trace-analysis .proof-tools { margin:16px 0 8px; border-top:1px solid var(--line); padding-top:12px }
+.trace-query { border-top:1px solid var(--line); padding:15px 0; justify-content:space-between; align-items:start; font-size:.93rem }
+.trace-query span { display:block; color:var(--dim); margin-top:4px }
+.trace-query>div:last-child { text-align:right; min-width:105px }
+.trace-query .quiet { font-size:.87rem; margin-left:auto }
+.query-lab[open] { border-block:1px solid var(--line); padding-block:6px 15px; margin:8px 0 16px }
+.probe-form { margin-top:18px }
+.probe-form label { display:block; font-weight:600 }
+.probe-form input { display:block; width:100%; margin-block:8px 14px; padding:11px 13px; font:inherit; color:var(--text); background:var(--dark); border:1px solid #8ca49b; border-radius:4px }
+.probe-form input::placeholder { color:var(--dim) }
+.probe-form>div { display:flex; align-items:center; flex-wrap:wrap; gap:4px 20px }
+.probe-form .primary { font-size:.95rem; padding:9px 16px }
+.probe-status:not(:empty) { border-top:1px solid var(--line); margin-top:16px; padding-top:7px }
+.probe-status p.hit { color:var(--mint) }
+.probe-status p.miss { color:var(--coral) }
+.probe-hits ol { overflow-y:auto; max-height:min(420px,54svh); margin:12px 0 0; padding-left:2rem }
+.probe-hits li { border-top:1px solid var(--line); padding:0 }
+.probe-hits button { display:flex; width:100%; gap:12px; padding:10px; align-items:center; justify-content:space-between; text-align:left; outline-offset:-3px }
+.probe-hits button:hover { background:#ffffff0c }
+.probe-hits button svg { color:var(--gold) }
+.probe-hits small { display:block; color:var(--dim); margin-top:3px }
+.more-traces a { padding:12px 0; border-top:1px solid var(--line); min-height:76px; text-decoration:none; font-weight:600 }
+.more-traces a span { flex:1 }
+.more-traces img { width:56px; height:54px; object-fit:contain }
+.trace-error { margin:42px 0 }
+.trace-error p { margin:20px 0 }
+.record-controls,.record-shortcuts { flex-wrap:wrap; gap:8px 14px }
+.record-controls input { color:var(--text); background:var(--wall); border:1px solid #8ca49b; padding:9px; font:inherit; min-height:44px; width:7rem; border-radius:4px }
+.record-controls button[type=submit] { margin-right:auto }
+.record-controls .round:hover:enabled { color:var(--ink) }
+#record-entry { margin:20px 0; overflow-wrap:anywhere }
+#record-entry p { margin:10px 0 }
+#record-entry .catalog-text { padding-bottom:0 }
+.record-shortcuts { border-top:1px solid var(--line); padding-top:10px }
+@media(max-width:1000px) {
+  .trace-spread { grid-template-columns:minmax(0,35%) minmax(0,1fr); gap:17px 26px }
+  .trace-spread h1 { font-size:1.85rem }
+  .trace-spread .stub { min-width:65px }
+  .trace-spread .stub strong { font-size:1.85rem }
+  .trace-spread blockquote { padding:14px 17px; font-size:.98rem }
+  .map-panel .options button { font-size:.89rem }
+  .trace-art { --edge:7px }
+  .trace-frame img { max-height:410px }
+  .trace-choices,.trace-choices select { gap:7px 12px; font-size:.87rem }
+  .trace-choices select { margin-left:3px; padding:7px 5px }
+  .picked-record { gap:12px }
+  .picked-record img { width:61px; height:80px }
+  .trace-foot { gap:28px }
+}
+@media(max-width:760px) {
+  #results:has(.trace) { max-width:630px }
+  .trace-nav { padding:8px 0; gap:12px }
+  .trace-nav select { flex:1; padding-inline:5px; font-size:.94rem }
+  .trace-nav .quiet { font-size:.9rem; gap:4px }
+  .trace-nav .quiet svg { width:16px }
+  .trace-spread { grid-template-columns:minmax(0,31%) minmax(0,1fr); grid-template-rows:auto auto auto; grid-template-areas:'title title' 'art slip' 'map map'; gap:17px 14px; margin:20px 0 27px }
+  .trace-spread h1 { font-size:1.58rem }
+  .trace-art { padding:0; --edge:5px }
+  .trace-frame img { max-height:190px }
+  .trace-frame>svg { width:26px; height:26px; padding:5px; bottom:7px; right:7px }
+  .trace-art figcaption { margin-top:8px; line-height:1.12 }
+  .trace-art figcaption a { font:600 .85rem/1.2 Karla,sans-serif; display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:3; overflow:hidden }
+  .trace-art figcaption p,.trace-art figcaption button,.trace-spread .stub { display:none }
+  .trace-art figcaption a svg { display:none }
+  .trace-spread blockquote { font-size:.98rem; line-height:1.45; padding:14px }
+  .trace-spread .slip { align-self:center }
+  .map-panel .options { margin:0 0 12px }
+  .map-panel .options button { font-size:.91rem; line-height:1.18; padding:8px 3px }
+  #trace-metrics { font-size:.94rem }
+  #trace-metrics span { font-size:.9rem }
+  #trace-rule { font-size:.82rem; margin:3px 0 9px }
+  #map-key { gap:8px }
+  #map-key span { flex:1; line-height:1.25 }
+  .trace-choices { flex-wrap:nowrap; align-items:end; gap:10px }
+  .trace-choices label { flex:1 1 0%; min-width:0 }
+  .trace-choices select { display:block; width:100%; margin:4px 0 0; font-size:1rem }
+  .picked-record { align-items:start; padding-top:14px }
+  .picked-record>svg { align-self:center; width:16px }
+  .pick-result { font-size:.85rem; gap:2px 10px }
+  .pick-result span { width:100%; font-size:.93rem }
+  .picked-record strong { font-size:1.05rem }
+  .trace-foot { display:block; padding-block:21px }
+  .trace-foot h2 { margin-bottom:12px; font-size:1.28rem }
+  .trace-analysis { margin-bottom:30px }
+  .record-controls { gap:8px }
+  .record-controls input { width:5.8rem }
+  .trace-query { gap:8px }
+}
+@media(max-width:370px) {
+  .trace-nav a span { display:none }
+  .trace-nav a { min-width:36px; justify-content:center }
+  .trace-spread blockquote { font-size:.92rem; padding:11px }
+  .trace-range { gap:6px }
+  .trace-range .quiet { font-size:.88rem }
+}

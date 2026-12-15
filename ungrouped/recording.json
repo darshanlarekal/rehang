@@ -1,0 +1,96 @@
+{
+  "id": "chatcmpl-mxk4b55u_07k54e",
+  "model": "subq-savant-1.4",
+  "created": 1797061986,
+  "usage": {
+    "prompt_tokens": 2770174,
+    "completion_tokens": 15254,
+    "total_tokens": 2785428,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 14391
+    }
+  },
+  "seconds": 283.16,
+  "request_sha256": "8a5b67777c7de5d0ab5f5c7ae15881e372d40aeb02b03e110c68a98ecbdd1f58",
+  "request_bytes": 12006211,
+  "matches": {
+    "L01": {
+      "quote": "low tide made it difficult to pump water",
+      "record": 1028,
+      "why": "Flagged: this thematic guess is unverified; the catalog has thousands of near-duplicate records and I cannot confirm the exact source without the first-pass table."
+    },
+    "L02": {
+      "quote": "volcanoes entered the scientific and popular imagination",
+      "record": 1813,
+      "why": "Flagged: matches the volcanic-eruption aquatint subject, but the exact span is not confirmed in that record."
+    },
+    "L03": {
+      "quote": "blazing sunset over wilderness",
+      "record": 9996,
+      "why": "Flagged: plausible for an American landscape of 1860 symbolically read against the coming war, but not verified."
+    },
+    "L04": {
+      "quote": "combining multiple views of a single figure",
+      "record": 14238,
+      "why": "Degas's Frieze of Dancers is built from multiple views of one figure; the 'four' detail is not certain."
+    },
+    "L05": {
+      "quote": "rich surface and intense, vibrating palette",
+      "record": 4978,
+      "why": "Flagged: a Degas late pastel of dancers matches the subject, but the specific colors are not confirmed."
+    },
+    "L06": {
+      "quote": "the only one he created entirely using crayon électrique",
+      "record": 9479,
+      "why": "Flagged: the two ballerinas by a curtain fit Degas's Two Dancers in the Wings, though the 'diffuse lines' wording is unverified."
+    },
+    "L07": {
+      "quote": "flat, decorative space",
+      "record": 1208,
+      "why": "Flagged: a pine-and-mountain canvas by Segantini is plausible, but the branch detail is unverified."
+    },
+    "L08": {
+      "quote": "full power of his mature style",
+      "record": 9300,
+      "why": "Flagged: Van Gogh's autumnal poplars fit the charged brushwork, but the exact colors/mood are unconfirmed."
+    },
+    "L09": {
+      "quote": "village and figures",
+      "record": 13353,
+      "why": "Flagged: Van Gogh's Large Plane Trees includes village figures and massive trunks, but this is a weak guess."
+    },
+    "L10": {
+      "quote": "one of the first artists to specialize in flower painting",
+      "record": 5660,
+      "why": "Flagged: Bosschaert's flower still life is plausible for the listed blooms, but not verified."
+    },
+    "L11": {
+      "quote": "whose full, rounded shapes he likened to the female body",
+      "record": 4479,
+      "why": "Renoir's Roses in a Vase is the still life with roses, and the record explicitly praises his rose painting."
+    },
+    "L12": {
+      "quote": "ten tulip bulbs could cost more than a stately Amsterdam canal house",
+      "record": 3085,
+      "why": "Flagged: tulip-mania records make this plausible, but 'bouquet' does not exactly fit a single-tulip study."
+    },
+    "L13": {
+      "quote": "whose mast and rigging span the left foreground",
+      "record": 9410,
+      "why": "Flagged: Hiroshige's Susaki print foregrounds ship rigging, not an oar; this is the closest thematic match but unverified."
+    },
+    "L14": {
+      "quote": "snowflakes are created by carving their shapes out of the woodblock",
+      "record": 1009,
+      "why": "Flagged: Hiroshige's Kambara snow print is a plausible match for figures crossing in snow, but the hats/umbrellas detail is not confirmed."
+    },
+    "L15": {
+      "quote": "Figures scurry across the bridge amid slanting sheets of rain",
+      "record": 976,
+      "why": "Hiroshige's Sudden Shower over Shin-Ōhashi Bridge depicts people crossing in rain; note that record 1752 describes the same print."
+    }
+  }
+}

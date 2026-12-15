@@ -1,0 +1,121 @@
+{
+  "id": "chatcmpl-mxk8ltns_ddart2",
+  "model": "subq-savant-1.4",
+  "created": 1797069204,
+  "usage": {
+    "prompt_tokens": 117386,
+    "completion_tokens": 25098,
+    "total_tokens": 142484,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 23731
+    }
+  },
+  "seconds": 518.75,
+  "request_sha256": "2f99c71036fd3071073a79d34f9ac77a6784f6ca325b7ffb78b19e3339b9c004",
+  "request_bytes": 512150,
+  "matches": {
+    "L01": {
+      "record": 8304,
+      "quote": "made of alabaster, a soft stone suited for carving fine detail",
+      "why": "The fragment warns that alabaster dissolves with water treatment; [8304] is an alabaster sculpture whose record discusses its softness and conservation (uncertain among the alabaster records)."
+    },
+    "L02": {
+      "record": 7507,
+      "quote": "a virtuoso enameling method popular in Paris",
+      "why": "The fragment discusses émaux de plique attribution; [7507] is the only record describing émail de plique."
+    },
+    "L03": {
+      "record": 9670,
+      "quote": "the real Mansur stands with his wife, addressing the seated judge",
+      "why": "The fragment mentions documents before a judge in an Islamic context; [9670] is the Tuti-nama scene of the false Mansur brought before the judge."
+    },
+    "L04": {
+      "record": 10112,
+      "quote": "inspired by a 1602 Chinese book that featured images",
+      "why": "The fragment cites the 1602 Xianfo qizong; [10112] names Sōtatsu’s 1602 Chinese source of Buddhist and Daoist sages."
+    },
+    "L05": {
+      "record": 6282,
+      "quote": "let ink remain on the surface of his printing plate",
+      "why": "The fragment praises Delâtre’s inking; [6282] says Delâtre left ink on the plate to create a distinct mood."
+    },
+    "L06": {
+      "record": 4635,
+      "quote": "devotional images were provided for each monk’s cell",
+      "why": "The fragment notes Netherlandish detail and a window landscape; [4635] is Rogier van der Weyden’s Netherlandish Crucifixion made for a Carthusian cell (uncertain)."
+    },
+    "L07": {
+      "record": 10549,
+      "quote": "modeled after the designs of François Boucher",
+      "why": "The fragment describes a porcelain figure group from Catherine of Russia’s 1779 service; [10549] is a Sèvres biscuit figure group dated c. 1768–78 (uncertain)."
+    },
+    "L08": {
+      "record": 5885,
+      "quote": "third suitor, who is an archer, shoots the wicked fairy",
+      "why": "The fragment describes a prince traveling with bow, arrows, sword, and dagger; [5885] shows the archer suitor riding a magic horse to rescue Zuhra."
+    },
+    "L09": {
+      "record": 12764,
+      "quote": "Many Plains peoples hold lavishly quilled or beaded cradles in high esteem",
+      "why": "The fragment discusses Plains cradles; [12764] is a Lakota cradle or baby carrier."
+    },
+    "L10": {
+      "record": 5258,
+      "quote": "Captions in Ge’ez––an eastern African language",
+      "why": "The fragment notes Ge’ez captions naming holy men; [5258] has Ge’ez captions identifying each apostle."
+    },
+    "L11": {
+      "record": 51,
+      "quote": "Pure white jade like this, known to the Chinese",
+      "why": "The fragment describes polished white jade with surviving stone skin; [51] is the white jade waterpot, though the fragment says horse while the record says ram’s-head spout (uncertain)."
+    },
+    "L12": {
+      "record": 2805,
+      "quote": "Poor singers like these could be seen on the streets of Paris",
+      "why": "The fragment describes two singers in a pious all-male gathering; [2805] is Ribot’s painting of singers, though the Sufi context is not corroborated (uncertain)."
+    },
+    "L13": {
+      "record": 3538,
+      "quote": "shows the spire of Salem’s Baptist church rising up between two houses",
+      "why": "The fragment mentions Salem’s Baptist Church in Burchfield; [3538] describes that church spire in Burchfield’s Salem scene."
+    },
+    "L14": {
+      "record": 4211,
+      "quote": "also adorned many of Worcester’s tea services",
+      "why": "The fragment ties a scale pattern to Worcester porcelain; [4211] is the Worcester punch bowl record, though the scale pattern itself is not in the remaining text (uncertain)."
+    },
+    "L15": {
+      "record": 3250,
+      "quote": "This relic is housed inside of the portable altar",
+      "why": "The fragment describes a limestone relic from the Holy Cross block on Golgotha; [3250] is that relic housed in Gertrude’s portable altar."
+    },
+    "L16": {
+      "record": 12862,
+      "quote": "beat his chest with a rock to alleviate his frequent hallucinations",
+      "why": "The fragment describes Jerome beating his chest with a rock because of hallucinations; [12862] says exactly that."
+    },
+    "L17": {
+      "record": 3899,
+      "quote": "men bring gifts and sacks of tribute",
+      "why": "The fragment describes a clerk recording Babur’s tribute; [3899] shows Babur enthroned as tribute is brought after victory."
+    },
+    "L18": {
+      "record": 9466,
+      "quote": "exchange gifts required on occasions of birth, marriage, or death",
+      "why": "The fragment says objects were marriage gifts or memorials; [9466] describes Sumba hinggi exchanged at birth, marriage, and death, though the fragment’s “chargers” wording is uncertain."
+    },
+    "L19": {
+      "record": 13117,
+      "quote": "jewels in her hair, the silver thread and expensive lace",
+      "why": "The fragment mentions a merchant’s daughter’s jewels and lace as wealth; [13117] discusses the sitter as a London merchant’s daughter with jewels, silver thread, and lace."
+    },
+    "L20": {
+      "record": 12815,
+      "quote": "continuous arabesque vine behind the Qur’anic text",
+      "why": "The fragment mentions flowering plants echoing Qur’anic paradise; [12815] is the mihrab with Qur’anic text, arabesque vine, and paradise colors (uncertain)."
+    }
+  }
+}

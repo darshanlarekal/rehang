@@ -1,0 +1,52 @@
+[
+  {
+    "name": "Skies on fire",
+    "note": "Three nineteenth-century landscapes, all oil on canvas. One British painter and two American painters. What looks like fire in the sky is literal in two works, but only a sunset in the other. Two of the artists painted disasters in Europe.",
+    "works": ["1965.233", "1942.647", "1949.541"],
+    "labels": [
+      "Initially, a low tide made it difficult to pump water to land and hampered steamers towing firefighting equipment along the river.",
+      "It is not certain that he actually saw an eruption, although the resultant painting presents a convincing image of spewing lava and ash.",
+      "Created on the eve of the Civil War, the painting's subject can be interpreted as symbolically evoking the coming conflagration."
+    ]
+  },
+  {
+    "name": "In the wings",
+    "note": "One French artist, three views of ballet away from the stage lights. Different techniques: oil, pastel, drypoint. In one work a figure may have been repeated several times.",
+    "works": ["1946.83", "2026.52", "1916.1043"],
+    "labels": [
+      "This painting may depict a single dancer seen from four different viewpoints.",
+      "Powdery layers of yellow, orange, and pink pastel create a rough surface characteristic of Degas’s late work in the medium.",
+      "Here, he used the diffuse lines created by this technique to portray the anxious stasis of two young ballerinas standing beside a massive, dark curtain, waiting to perform."
+    ]
+  },
+  {
+    "name": "Southern light",
+    "note": "Three landscapes in southern France, all oils on fabric. Two have the same Dutch artist, year and town in their records. One of those records names the other work in its description. The other painter was French and returned many times to the same peak.",
+    "works": ["1947.209", "1958.32", "1958.21"],
+    "labels": [
+      "A branch of one of the pines extends from the left of the canvas across the sky, echoing the slope of the mountain, linking the near and the far.",
+      "Trees twist and lean against a darkening sky, while the intense colors applied with charged brushstrokes convey his emotional reaction to the subject.",
+      "There are heaps of sand, stones, and the gigantic trunks—the leaves yellowing and here and there you can get a glimpse of a house front and small figures."
+    ]
+  },
+  {
+    "name": "In full bloom",
+    "note": "Three flower still lifes. Two are by French Impressionists, one of whom is mentioned in the other's record as a studio companion. The third is an early Dutch painting on copper. All three use different supports.",
+    "works": ["1941.14", "1960.108", "1953.155"],
+    "labels": [
+      "Isolated against a dark background, the fully mature peonies, potted hydrangeas, and basketed lilacs spill downward and outward from the geraniums at the rear.",
+      "The palette Renoir used to depict the seven roses in this still life ranges from various shades of red to warm whites, light yellows, and pinks.",
+      "The flowers in this bouquet might be common today, but in the 1600s they were costly rarities."
+    ]
+  },
+  {
+    "name": "Bridges of Edo",
+    "note": "One Japanese artist, three color woodblock prints. All three titles name bridges in the same city, although a single piling is all we see of one bridge. Two prints date to the same year; one of those records mentions rebuilding after a disaster.",
+    "works": ["1924.971", "1992.73", "1921.318"],
+    "labels": [
+      "Hiroshige’s dramatic composition instead foregrounds the oar of a passing boat.",
+      "This print shows people shielding themselves from the snow with hats and umbrellas as they cross it.",
+      "People try to protect themselves from sudden sheets of rain as they cross the bridge in opposite directions."
+    ]
+  }
+]

@@ -1,0 +1,96 @@
+{
+  "id": "chatcmpl-mxk4b27a_y4iu5a",
+  "model": "subq-savant-1.4",
+  "created": 1797061984,
+  "usage": {
+    "prompt_tokens": 50074,
+    "completion_tokens": 16613,
+    "total_tokens": 66687,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 15885
+    }
+  },
+  "seconds": 124.94,
+  "request_sha256": "64a11ba2b62cd40f3d18e899a5095d9176e3810a01d11d9d6fd873166ca0285b",
+  "request_bytes": 220134,
+  "matches": {
+    "L01": {
+      "record": 9024,
+      "quote": "fishing folk gathering their boats around a series of steps",
+      "why": "Low-tide river imagery with boats and exposed steps fits this Oporto etching; the firefighting-steamer detail is uncertain."
+    },
+    "L02": {
+      "record": 7956,
+      "quote": "spewing hot lava and burning clouds of volcanic ash",
+      "why": "The volcanic-eruption imagery matches this Vesuvius aquatint; eyewitness uncertainty is flagged."
+    },
+    "L03": {
+      "record": 7855,
+      "quote": "created this work during the same year the Civil War started",
+      "why": "The 1861 dating and Union flag support the fragment’s Civil War symbolism reading."
+    },
+    "L04": {
+      "record": 14238,
+      "quote": "combining multiple views of a single figure",
+      "why": "Frieze of Dancers is the Degas painting described as showing one figure from multiple viewpoints."
+    },
+    "L05": {
+      "record": 4978,
+      "quote": "This pastel’s rich surface and intense, vibrating palette",
+      "why": "This late Degas pastel of dancers matches the powdery, layered pastel description."
+    },
+    "L06": {
+      "record": 9479,
+      "quote": "the only one he created entirely using crayon électrique",
+      "why": "Two Dancers in the Wings matches the two ballerinas waiting in the wings, made with crayon électrique."
+    },
+    "L07": {
+      "record": 3350,
+      "quote": "two umbrella pines and the mountain towering over the scene",
+      "why": "Cezanne’s Mount Sainte-Victoire view explicitly includes the two pines linking foreground and mountain."
+    },
+    "L08": {
+      "record": 9300,
+      "quote": "This painting reveals the full power of his mature style",
+      "why": "Van Gogh’s autumnal poplars and charged brushwork match the emotional, twisting-tree description."
+    },
+    "L09": {
+      "record": 7714,
+      "quote": "dynamic interlacing forms of the tree trunks and branches",
+      "why": "Corot’s Lormes woodland scene has giant interlacing trunks with a small human presence; the house-front detail is uncertain."
+    },
+    "L10": {
+      "record": 13835,
+      "quote": "A passion for cultivating beautiful rather than useful plants took hold",
+      "why": "Monnoyer’s flower bouquet belongs to this 17th-century botanical/flower-print context."
+    },
+    "L11": {
+      "record": 4479,
+      "quote": "He was particularly fond of roses, whose full, rounded shapes",
+      "why": "Renoir’s Roses in a Vase directly matches the seven-rose still life and palette description."
+    },
+    "L12": {
+      "record": 4616,
+      "quote": "Studies of flower arrangements in the European manner",
+      "why": "The Indian miniature bouquet record discusses imported European flower studies under Jahangir in the 1600s."
+    },
+    "L13": {
+      "record": 9410,
+      "quote": "the viewer seems to be floating in the bay on board a ship",
+      "why": "This Hiroshige low-tide shellfish print uses a boat in the foreground; the specific oar detail is uncertain."
+    },
+    "L14": {
+      "record": 1009,
+      "quote": "This print may be the first by Hiroshige to depict falling snow",
+      "why": "Hiroshige’s Kambara snow scene matches the people crossing in snow with hats and umbrellas."
+    },
+    "L15": {
+      "record": 976,
+      "quote": "Figures scurry across the bridge amid slanting sheets of rain",
+      "why": "This is Hiroshige’s Sudden Shower over Shin-Ōhashi Bridge, showing people crossing the bridge in rain."
+    }
+  }
+}

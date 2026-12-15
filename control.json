@@ -1,0 +1,96 @@
+{
+  "id": "chatcmpl-mxk4j99g_vnsyim",
+  "model": "subq-savant-1.4",
+  "created": 1797062367,
+  "usage": {
+    "prompt_tokens": 65728,
+    "completion_tokens": 30979,
+    "total_tokens": 96707,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 29939
+    }
+  },
+  "seconds": 484.82,
+  "request_sha256": "458ae03080383a6e991c851719ddab2516d7d2d3d7f06b69b6788a1636a63aa3",
+  "request_bytes": 288993,
+  "matches": {
+    "L01": {
+      "record": 10702,
+      "quote": "ladders and long hooks run toward a building",
+      "why": "The fragment describes firefighting activity on a river; this is the catalog’s clearest firefighting scene. I flag it as uncertain because the record is a Gobelins tapestry, not the oil-on-canvas landscape described in the packing note."
+    },
+    "L02": {
+      "record": 7956,
+      "quote": "spewing hot lava and burning clouds of volcanic ash",
+      "why": "The fragment’s uncertain witness and convincing lava/ash image fit this Vesuvius eruption print. Flagged: the record is an aquatint, not an oil painting."
+    },
+    "L03": {
+      "record": 9996,
+      "quote": "Church painted this spectacular view of a blazing sunset",
+      "why": "Painted in 1860, the blazing sunset could be read as a pre-Civil War conflagration omen."
+    },
+    "L04": {
+      "record": 14238,
+      "quote": "Equally radical is the idea of combining multiple views of a single figure.",
+      "why": "This oil Frieze of Dancers explicitly combines multiple views of one dancer."
+    },
+    "L05": {
+      "record": 4978,
+      "quote": "He invented special techniques that allowed him to build layer upon layer of color",
+      "why": "The fragment’s powdery pastel layers match this late Degas pastel of dancers."
+    },
+    "L06": {
+      "record": 9479,
+      "quote": "This work is the only one he created entirely using crayon électrique",
+      "why": "The drypoint technique and two ballerinas in the wings match Two Dancers in the Wings."
+    },
+    "L07": {
+      "record": 3350,
+      "quote": "two umbrella pines and the mountain towering over the scene",
+      "why": "Cezanne’s Sainte-Victoire view includes the pines whose branch links near and far."
+    },
+    "L08": {
+      "record": 9300,
+      "quote": "This painting reveals the full power of his mature style.",
+      "why": "Van Gogh’s twisted poplars and charged brushwork convey his emotional response at Saint-Rémy."
+    },
+    "L09": {
+      "record": 13353,
+      "quote": "under some enormous plane trees—repairing the pavements",
+      "why": "The road-menders’ sand and stones, huge trunks, and village glimpse match this Saint-Rémy painting."
+    },
+    "L10": {
+      "record": 7018,
+      "quote": "Monet's energetic brushwork conveys the sparkling play of light on leaves and petals.",
+      "why": "This is the best flower-still-life fit for Monet’s Spring Flowers, with the described varied blooms."
+    },
+    "L11": {
+      "record": 4479,
+      "quote": "He was particularly fond of roses",
+      "why": "Renoir’s Roses in a Vase is the seven-rose still life with the red-to-pink palette."
+    },
+    "L12": {
+      "record": 5660,
+      "quote": "One of the first artists to specialize in flower painting",
+      "why": "Bosschaert’s 1606 oil-on-copper flower piece explains the 1600s rarity of the blooms."
+    },
+    "L13": {
+      "record": 13695,
+      "quote": "only part of a bridge piling is visible",
+      "why": "The title names Eitai Bridge, but the bridge is reduced to a piling while boats and river dominate."
+    },
+    "L14": {
+      "record": 4946,
+      "quote": "This panoramic scene features a river passing snow-covered mountains along the Kiso Road.",
+      "why": "The snow-covered Kiso Road scene is the 1857 snow print that pairs with L15. Flagged: this title does not explicitly name a bridge."
+    },
+    "L15": {
+      "record": 1752,
+      "quote": "Published two years after the great earthquake and fire of 1855",
+      "why": "The rain crossing Shin-Ōhashi matches this record, which also mentions the bridge’s rebuilding after disaster."
+    }
+  }
+}

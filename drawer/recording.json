@@ -1,0 +1,121 @@
+{
+  "id": "chatcmpl-mxk8l6im_8gf7lw",
+  "model": "subq-savant-1.4",
+  "created": 1797069173,
+  "usage": {
+    "prompt_tokens": 2593120,
+    "completion_tokens": 25123,
+    "total_tokens": 2618243,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 24229
+    }
+  },
+  "seconds": 448.32,
+  "request_sha256": "e642d4ab91b31f95f5f00829bd6627881fbaf5fec68b69fd9ee295eb20965885",
+  "request_bytes": 11176909,
+  "matches": {
+    "L01": {
+      "quote": "The lifelike quality of the figure is due in large part to the alabaster",
+      "record": 112,
+      "why": "Both concern alabaster’s softness and carving; uncertain because several alabaster mourner records share this language."
+    },
+    "L02": {
+      "quote": "This rare four-lobed plaque is a superb example of émail de plique",
+      "record": 7507,
+      "why": "The fragment discusses émaux de plique and attribution problems; the record is an émail de plique plaque."
+    },
+    "L03": {
+      "quote": "the real Mansur stands with his wife, addressing the seated judge",
+      "record": 9670,
+      "why": "Both involve testimony/documents before a judge in an Islamic courtly setting; uncertain."
+    },
+    "L04": {
+      "quote": "inspired by a 1602 Chinese book",
+      "record": 10112,
+      "why": "The record’s 1602 Chinese source matches the Xianfo qizong publication described in the fragment."
+    },
+    "L05": {
+      "quote": "let ink remain on the surface of his printing plate",
+      "record": 6282,
+      "why": "The record is about Auguste Delâtre’s printing/inking and the mood created by plate tone."
+    },
+    "L06": {
+      "quote": "interrupted by the Archangel Gabriel as she reads a book of hours",
+      "record": 8391,
+      "why": "Netherlandish Annunciation interior with a window/landscape detail; uncertain."
+    },
+    "L07": {
+      "quote": "This figure group was likely modeled after the designs of François Boucher",
+      "record": 10549,
+      "why": "Sèvres biscuit figure group plausibly connected to the Catherine of Russia service; uncertain."
+    },
+    "L08": {
+      "quote": "The raja’s son, wearing orange, stands with his hands raised in supplication",
+      "record": 11224,
+      "why": "Both describe a prince on a narrative journey; uncertain."
+    },
+    "L09": {
+      "quote": "Many Plains peoples hold lavishly quilled or beaded cradles in high esteem",
+      "record": 12764,
+      "why": "The record is a Plains cradle/baby carrier."
+    },
+    "L10": {
+      "quote": "an eastern African language dating to the 400s BCE",
+      "record": 5258,
+      "why": "The record identifies Ge’ez captions on an Ethiopian diptych, matching the fragment."
+    },
+    "L11": {
+      "quote": "Desk objects included paper weights; seals and seal paste boxes",
+      "record": 716,
+      "why": "The record is a white jade horse; uncertain because its description is generic."
+    },
+    "L12": {
+      "quote": "a Mughal prince visiting a Sufi holy man in his cave dwelling",
+      "record": 7816,
+      "why": "Sufi context and all-male gathering; uncertain."
+    },
+    "L13": {
+      "quote": "shows the spire of Salem’s Baptist church rising up between two houses",
+      "record": 3538,
+      "why": "The record is Burchfield’s Church Bells Ringing, Rainy Winter Night."
+    },
+    "L14": {
+      "quote": "Both the birds and their frames were inspired by Chinese motifs",
+      "record": 4211,
+      "why": "The record is Worcester porcelain with adapted Chinese ornament; uncertain."
+    },
+    "L15": {
+      "quote": "This relic is housed inside of the portable altar",
+      "record": 3250,
+      "why": "The record is the limestone relic of the stone supporting the Holy Cross."
+    },
+    "L16": {
+      "quote": "Jerome was said to have beat his chest with a rock",
+      "record": 12862,
+      "why": "The record describes Dürer’s Saint Jerome in Penitence holding a rock."
+    },
+    "L17": {
+      "quote": "men bring gifts and sacks of tribute",
+      "record": 3899,
+      "why": "The record depicts Babur receiving tribute after victory."
+    },
+    "L18": {
+      "quote": "Reserved for use at festival events such as a wedding",
+      "record": 1086,
+      "why": "Maiolica charger with heraldry used for marriage/commemorative occasions; uncertain."
+    },
+    "L19": {
+      "quote": "glittering jewels, filmy lace, knots of ribbons, heavy black silk",
+      "record": 2780,
+      "why": "The record describes a wealthy Dutch woman’s jeweled, lace-trimmed costume."
+    },
+    "L20": {
+      "quote": "arabesque patterns that evoke a paradisiacal setting",
+      "record": 12002,
+      "why": "Carpet with paradise-vegetation associations; uncertain."
+    }
+  }
+}
